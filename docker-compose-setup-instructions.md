@@ -7,7 +7,7 @@ Below are version of docker that i am currently using, you can use the version t
 
 ## Instructions
 
-docker-compose will start 3 container once you execute [docker-compose.yml](https://github.com/karthiksurabathula/school/blob/master/docker-compose.yml) file, but before that below are few configurations that needs to be changed.
+docker-compose will start 3 container once you execute [docker-compose.yml](https://github.com/vampinnamaneni/school/blob/master/docker-compose.yml) file, but before that below are few configurations that needs to be changed.
 
  volumes:  
       - **E:/kube/school/mysql**:/var/lib/mysql
@@ -27,4 +27,4 @@ Application is accessible in below url
 
 http://localhost:8080/ or http://**host ip address**:8080/
 
-Instructions on application setup and login details - [Application Guide](https://github.com/karthiksurabathula/school/wiki/Application-guide)
+Instructions on application setup and login details - [Application Guide](https://github.com/vampinnamaneni/school/wiki/Application-guide)
