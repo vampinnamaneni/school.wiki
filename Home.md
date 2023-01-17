@@ -9,7 +9,7 @@ If you want to try the application i have also created docker-compose file which
 
 ## Setup
 Docker container with pre-configured application are available in public repository, you can use those images or rebuild based on your requirement.
-* [Build application](https://github.com/karthiksurabathula/school/wiki/Build-application)
+* [Build application](https://github.com/vampinnamaneni/school/wiki/Build-application)
 * [Docker-compose](https://github.com/karthiksurabathula/school/wiki/docker-compose-setup-instructions) (Not recommended for high availability environment)
 * [Kubernetes](https://github.com/karthiksurabathula/school/tree/master/kubernetes) (High availability cluster)
 
