@@ -45,4 +45,4 @@ Once the dependencies are downloaded, below command will generate production rea
 **ng build --prod** or **npm build**
 
 * Place all the files from dist/school in the httpd docs folder of apache to be deployed.
-* For the application to pass through cors additional config is required to httpd.conf from apache. For apache24 you can use the copy of httpd conf to get this working https://github.com/karthiksurabathula/school/blob/master/Apache24/conf/httpd.conf (windows specific - rotatelogs.exe, remove ".exe" in linux)
+* For the application to pass through cors additional config is required to httpd.conf from apache. For apache24 you can use the copy of httpd conf to get this working https://github.com/vampinnamaneni/school/blob/master/Apache24/conf/httpd.conf (windows specific - rotatelogs.exe, remove ".exe" in linux)
