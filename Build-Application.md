@@ -21,7 +21,7 @@ password: Password
 ### Java Application
 To build application clone the repository, you should see **spring-boot** folder which contains the application logic, application itself is configured to generate **jar** file if you run the below command once the dependencies are downloaded
 
-**mvnw clean package**
+**mvn clean package**
 
 Once you the above command, jar file will be generated with application name configure in pom.xml
 
